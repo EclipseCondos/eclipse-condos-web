@@ -1,15 +1,16 @@
-
-import React from 'react';
 import styles from '@/styles/Home/aboutus.module.css';
+import { metadatos } from '@/lib/metadatos';
 
-// Los metadatos se manejan automáticamente por el sistema de títulos centralizado
+export const metadata = metadatos({
+  ruta: '/amenidades',
+  titulo: 'Amenidades',
+  descripcion: 'Amenidades del complejo Mareazul en Playa del Carmen para los huéspedes de Eclipse Condos.',
+});
 
-const AboutUs = () => {
-    return (
-        <div>
-            <span className={styles.titleWord}>Amenidades</span>
-        </div>
-    );
-};
-
-export default AboutUs;
+export default function Amenidades() {
+  return (
+    <div>
+      <h1 className={styles.titleWord}>Amenidades</h1>
+    </div>
+  );
+}

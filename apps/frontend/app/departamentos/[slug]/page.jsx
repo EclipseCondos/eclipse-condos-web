@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { departamentos, getDepartamentoBySlug } from '@/data/departamentos';
 import { areasConFotos } from '@/lib/fotos';
+import { metadatos } from '@/lib/metadatos';
 import Calendario from '@/components/Casa/Calendario';
 import Collage from '@/components/Casa/Collage';
 import Recorrido from '@/components/Casa/Recorrido';
@@ -25,7 +26,13 @@ export async function generateMetadata({ params }) {
   if (!depto) {
     return {};
   }
-  return { title: depto.nombre, description: depto.descripcion };
+  return metadatos({
+    ruta: `/departamentos/${depto.slug}`,
+    titulo: depto.nombre,
+    descripcion: `${depto.nombre}: departamento para ${personas(depto)} en Mareazul, Playa del Carmen, con ${depto.recamaras} recámaras, ${depto.baños} baños y acceso a la playa del complejo.`,
+    imagen: `/images/og/${depto.slug}.jpg`,
+    textoImagen: `${depto.nombre}, en Mareazul, Playa del Carmen`,
+  });
 }
 
 // Cinco fotos para el collage: una por área, en el orden de PREFERENCIA_COLLAGE.
