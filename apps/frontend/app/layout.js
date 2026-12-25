@@ -1,9 +1,13 @@
+import { Inter } from 'next/font/google';
 import '@/styles/globals.css';
 import Navbar from '@/components/Navbar/Navbar';
-import TitleUpdater from '@/components/TitleUpdater';
 import VideoFondo from '@/components/VideoFondo/VideoFondo';
 import Redes from '@/components/Redes/Redes';
 import styles from '@/styles/Home/home.module.css';
+import { sitio } from '@/data/sitio';
+
+// Next la descarga al compilar y la sirve desde el propio dominio: Google no ve a los visitantes
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const viewport = {
   width: 'device-width',
@@ -11,12 +15,11 @@ export const viewport = {
   themeColor: '#000000',
 }
 
+// Base de todas las páginas. Título, descripción y tarjeta para compartir: src/lib/metadatos.js
 export const metadata = {
-  title: {
-    default: 'Eclipse Condos - Condominios de Lujo en Playa del Carmen',
-    template: '%s | Eclipse Condos'
-  },
-  description: 'Condominios de lujo en Mareazul, Playa del Carmen. Vive la experiencia única de Eclipse Condos con departamentos Luna, Mar, Sol y Tierra.',
+  metadataBase: new URL(sitio.url),
+  title: sitio.titulo,
+  description: sitio.descripcion,
   keywords: ['Eclipse Condos', 'condominios', 'Playa del Carmen', 'Mareazul', 'lujo', 'departamentos'],
   authors: [{ name: 'Eclipse Condos' }],
   creator: 'Eclipse Condos',
@@ -31,25 +34,12 @@ export const metadata = {
     apple: '/images/logo/Eclipse Condos Icon (white).png',
   },
   manifest: '/manifest.json',
-  openGraph: {
-    title: 'Eclipse Condos - Condominios de Lujo en Playa del Carmen',
-    description: 'Condominios de lujo en Mareazul, Playa del Carmen',
-    siteName: 'Eclipse Condos',
-    locale: 'es_MX',
-    type: 'website',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Eclipse Condos - Condominios de Lujo en Playa del Carmen',
-    description: 'Condominios de lujo en Mareazul, Playa del Carmen',
-  },
 }
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="es">
+    <html lang="es" className={inter.variable}>
       <body>
-        <TitleUpdater />
         <Navbar />
         <VideoFondo className={styles.homeVideo} />
         <main>{children}</main>

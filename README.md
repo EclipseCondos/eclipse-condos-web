@@ -127,7 +127,7 @@ npm run dev
 - **Nginx**: `infra/nginx/default.conf`
 
 #### Variables de Entorno
-- Frontend: Crear `.env.local` en `apps/frontend/`
+- Frontend: Crear `.env.local` en `apps/frontend/`. Opcional: `SITE_URL`, el dominio (sin barra final) que usan el sitemap y las imágenes al compartir; sin ella es `https://eclipsecondosmexico.com`
 - Backend: Crear `.env` en `apps/backend/`
 
 ### 🤝 Contribución
@@ -263,7 +263,7 @@ npm run dev
 - **Nginx**: `infra/nginx/default.conf`
 
 #### Environment Variables
-- Frontend: Create `.env.local` in `apps/frontend/`
+- Frontend: Create `.env.local` in `apps/frontend/`. Optional: `SITE_URL`, the domain (no trailing slash) used by the sitemap and share images; defaults to `https://eclipsecondosmexico.com`
 - Backend: Create `.env` in `apps/backend/`
 
 ### 🤝 Contributing

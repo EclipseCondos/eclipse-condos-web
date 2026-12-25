@@ -1,7 +1,3 @@
-/* Importar Futura Light desde Google Fonts como fallback */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap')
-layer(base);
-
 @import 'tailwindcss';
 
 /*
@@ -49,7 +45,7 @@ html,
 body {
   padding: 0;
   margin: 0;
-  font-family: Futura, "Futura Light", Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+  font-family: Futura, "Futura Light", var(--font-inter), -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
     Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
   /* clip en vez de hidden y sin height fija: así solo la ventana hace scroll
      (window.scrollTo, restauración del scroll y position: sticky funcionan) */

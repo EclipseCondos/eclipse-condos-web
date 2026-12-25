@@ -10,7 +10,7 @@
   overflow-x: hidden;
   overflow-y: auto; /* Permitir scroll vertical */
   scroll-behavior: smooth; /* Moved here from html selector */
-  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: var(--font-inter), 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-position: center center;
   background-size: cover;
   margin: 0;

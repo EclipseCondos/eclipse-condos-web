@@ -1,9 +1,14 @@
-"use client";
-import React from 'react';
 import Link from 'next/link';
-import { usePageTitle } from '../../src/hooks/usePageTitle';
 import styles from '@/styles/Departamentos.module.css';
 import { departamentos } from '@/data/departamentos';
+import { contacto } from '@/data/contacto';
+import { metadatos } from '@/lib/metadatos';
+
+export const metadata = metadatos({
+  ruta: '/departamentos',
+  titulo: 'Departamentos',
+  descripcion: 'Los cinco departamentos de Eclipse Condos en Mareazul, Playa del Carmen: Arena, Sol, Luna, Mar y Tierra. Compáralos y reserva en Airbnb.',
+});
 
 // Fondo de cada tarjeta del listado
 const colores = {
@@ -15,9 +20,6 @@ const colores = {
 };
 
 const DepartamentosPage = () => {
-  // Usar el hook para manejar el título automáticamente
-  usePageTitle();
-
   return (
     <div className={styles.departamentosPage}>
       <div className={styles.container}>
@@ -159,9 +161,14 @@ const DepartamentosPage = () => {
                 <span>Ver Preguntas Frecuentes</span>
                 <span className={styles.buttonIcon}>❓</span>
               </Link>
-              <Link href="/FAQ" className={styles.secondaryButton}>
-                <span>Conocer el Equipo</span>
-              </Link>
+              <a
+                href={`${contacto.whatsapp}?text=${encodeURIComponent('Hola, tengo una pregunta sobre Eclipse Condos')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.secondaryButton}
+              >
+                <span>Preguntar por WhatsApp</span>
+              </a>
             </div>
           </div>
         </section>
