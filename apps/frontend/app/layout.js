@@ -1,9 +1,13 @@
+import { Inter } from 'next/font/google';
 import '@/styles/globals.css';
 import Navbar from '@/components/Navbar/Navbar';
 import VideoFondo from '@/components/VideoFondo/VideoFondo';
 import Redes from '@/components/Redes/Redes';
 import styles from '@/styles/Home/home.module.css';
 import { sitio } from '@/data/sitio';
+
+// Next la descarga al compilar y la sirve desde el propio dominio: Google no ve a los visitantes
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const viewport = {
   width: 'device-width',
@@ -34,7 +38,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="es">
+    <html lang="es" className={inter.variable}>
       <body>
         <Navbar />
         <VideoFondo className={styles.homeVideo} />
