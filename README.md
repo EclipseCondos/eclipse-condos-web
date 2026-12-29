@@ -40,7 +40,7 @@ eclipse-condos-web/
 ├── 🚀 infra/                   # Infraestructura y despliegue
 │   └── nginx/                  # Configuración del servidor
 │
-└── 📖 Docs/                    # Documentación del proyecto
+└── 📖 documentacion/           # Documentación del proyecto
 ```
 
 ### 🚀 Comandos de Desarrollo
@@ -176,7 +176,7 @@ eclipse-condos-web/
 ├── 🚀 infra/                   # Infrastructure and deployment
 │   └── nginx/                  # Server configuration
 │
-└── 📖 Docs/                    # Project documentation
+└── 📖 documentacion/           # Project documentation
 ```
 
 ### 🚀 Development Commands
