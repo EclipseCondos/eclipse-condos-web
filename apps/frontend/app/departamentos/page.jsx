@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import styles from '@/styles/Departamentos.module.css';
 import { departamentos } from '@/data/departamentos';
-import { contacto } from '@/data/contacto';
+import { enlaceWhatsapp } from '@/data/contacto';
 import { metadatos } from '@/lib/metadatos';
 
 export const metadata = metadatos({
@@ -162,7 +162,7 @@ const DepartamentosPage = () => {
                 <span className={styles.buttonIcon}>❓</span>
               </Link>
               <a
-                href={`${contacto.whatsapp}?text=${encodeURIComponent('Hola, tengo una pregunta sobre Eclipse Condos')}`}
+                href={enlaceWhatsapp()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.secondaryButton}

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { departamentos, getDepartamentoBySlug } from '@/data/departamentos';
+import { enlaceWhatsapp } from '@/data/contacto';
 import { areasConFotos } from '@/lib/fotos';
 import { metadatos } from '@/lib/metadatos';
 import Calendario from '@/components/Casa/Calendario';
@@ -76,7 +77,7 @@ export default async function Pagina({ params }) {
     tono: otra.tono,
     resumen: `Para ${personas(otra)}, con ${otra.recamaras} recámaras y ${otra.baños} baños. También en Mareazul, con acceso a la playa del complejo.`,
   }));
-  const whatsapp = `${depto.whatsapp}?text=${encodeURIComponent(`Hola, me interesa el departamento ${depto.nombre}`)}`;
+  const whatsapp = enlaceWhatsapp(depto.nombre);
 
   return (
     <div className={styles.casa} style={{ '--bg': depto.tono }} data-casa>

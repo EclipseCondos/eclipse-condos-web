@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import styles from './FAQ.module.css';
 import { departamentos } from '@/data/departamentos';
-import { contacto } from '@/data/contacto';
+import { contacto, enlaceWhatsapp } from '@/data/contacto';
 
 const faqData = [
     {
@@ -171,7 +171,7 @@ const generalContactOptions = [
     id: 'whatsapp',
     name: "Consultas por WhatsApp",
     description: "Para preguntas sobre Eclipse Condos",
-    link: `${contacto.whatsapp}?text=${encodeURIComponent('Hola, tengo una pregunta sobre Eclipse Condos')}`,
+    link: enlaceWhatsapp(),
     icon: "💬",
     color: "whatsapp",
     accion: "Chatear"
