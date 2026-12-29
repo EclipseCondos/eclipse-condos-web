@@ -1,5 +1,7 @@
+"use client";
+import { usePathname } from 'next/navigation';
 import BotonLiquido from '@/components/BotonLiquido/BotonLiquido';
-import { contacto } from '@/data/contacto';
+import { contacto, enlaceWhatsapp } from '@/data/contacto';
 import styles from './Redes.module.css';
 
 function IconoWhatsApp() {
@@ -23,11 +25,16 @@ function IconoInstagram() {
 
 // WhatsApp e Instagram fijos en el lateral derecho de todas las páginas (#12).
 // Abren en otra pestaña, como cualquier enlace que sale del sitio.
-export default function Redes() {
+// En la página de una casa, el mensaje de WhatsApp pregunta por esa casa.
+// `casas` trae slug y nombre desde el layout, para no mandar todos los datos al navegador.
+export default function Redes({ casas }) {
+  const ruta = usePathname();
+  const casa = casas.find(({ slug }) => ruta === `/departamentos/${slug}`);
+
   return (
     <nav className={styles.redes} aria-label="Contacto y redes">
       <BotonLiquido
-        href={contacto.whatsapp}
+        href={enlaceWhatsapp(casa?.nombre)}
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Escríbenos por WhatsApp (se abre en otra pestaña)"

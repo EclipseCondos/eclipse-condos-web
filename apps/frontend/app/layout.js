@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar/Navbar';
 import VideoFondo from '@/components/VideoFondo/VideoFondo';
 import Redes from '@/components/Redes/Redes';
 import styles from '@/styles/Home/home.module.css';
+import { departamentos } from '@/data/departamentos';
 import { sitio } from '@/data/sitio';
 
 // Next la descarga al compilar y la sirve desde el propio dominio: Google no ve a los visitantes
@@ -43,7 +44,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         <VideoFondo className={styles.homeVideo} />
         <main>{children}</main>
-        <Redes />
+        <Redes casas={departamentos.map(({ slug, nombre }) => ({ slug, nombre }))} />
       </body>
     </html>
   )
