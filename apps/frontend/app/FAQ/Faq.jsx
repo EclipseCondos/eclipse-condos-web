@@ -171,7 +171,7 @@ const generalContactOptions = [
     id: 'whatsapp',
     name: "Consultas por WhatsApp",
     description: "Para preguntas sobre Eclipse Condos",
-    link: `${contacto.whatsapp}?text=${encodeURIComponent('Hola, tengo una pregunta sobre Eclipse Condos')}`,
+    link: `${contacto.whatsapp}?text=${encodeURIComponent('Hola, tengo una pregunta sobre Eclipse Condos...')}`,
     icon: "💬",
     color: "whatsapp",
     accion: "Chatear"

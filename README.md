@@ -276,6 +276,10 @@ npm run dev
 
 ---
 
+## 📚 Documentación / Documentation
+
+Índice / Index: [documentacion/README.md](documentacion/README.md)
+
 ## 📄 Licencia / License
 
 Este proyecto está bajo la licencia MIT. Ver el archivo `LICENSE` para más detalles.

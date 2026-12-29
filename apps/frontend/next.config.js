@@ -36,7 +36,7 @@ const nextConfig = {
   poweredByHeader: false,
   // Solo en desarrollo: permite abrir el servidor desde el teléfono en la red local
   // (http://<IP de la computadora>:3000). Si cambia la IP, actualízala aquí.
-  allowedDevOrigins: ['192.168.1.61'],
+  allowedDevOrigins: ['192.168.1.*'],
   turbopack: {}, // provide an explicit turbopack config to allow using a custom webpack config
   
   // Direcciones del sitio de Wix (inventario de su sitemap.xml, 25 dic 2026) y páginas
@@ -102,7 +102,6 @@ const nextConfig = {
       '~/apps': path.resolve(__dirname, '../../apps'),
       '~/backend': path.resolve(__dirname, '../../apps/backend'),
       '~/frontend': path.resolve(__dirname, '../../apps/frontend'),
-      '~/docs': path.resolve(__dirname, '../../Docs'),
       '~/infra': path.resolve(__dirname, '../../infra'),
     };
     return config;
