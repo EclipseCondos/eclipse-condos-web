@@ -92,7 +92,6 @@ const nextConfig = {
       // Alias para el frontend (@/) - Solo cliente Next.js
       '@': path.resolve(__dirname, './'),
       '@/components': path.resolve(__dirname, './src/components'),
-      '@/services': path.resolve(__dirname, './src/services'),
       '@/utils': path.resolve(__dirname, './src/utils'),
       '@/styles': path.resolve(__dirname, './styles'),
       '@/public': path.resolve(__dirname, './public'),
@@ -102,7 +101,6 @@ const nextConfig = {
       '~/apps': path.resolve(__dirname, '../../apps'),
       '~/backend': path.resolve(__dirname, '../../apps/backend'),
       '~/frontend': path.resolve(__dirname, '../../apps/frontend'),
-      '~/infra': path.resolve(__dirname, '../../infra'),
     };
     return config;
   },

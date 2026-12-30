@@ -7,13 +7,11 @@
       "@/components/*": ["./src/components/*"],
       "@/data/*": ["./src/data/*"],
       "@/lib/*": ["./src/lib/*"],
-      "@/services/*": ["./src/services/*"],
       "@/styles/*": ["./styles/*"],
       "p/*": ["./public/*"],
       "~/*": ["../../*"],
       "~/apps/*": ["../../apps/*"],
-      "~/backend/*": ["../../apps/backend/*"],
-      "~/infra/*": ["../../infra/*"]
+      "~/backend/*": ["../../apps/backend/*"]
     }
   },
   "exclude": ["node_modules", ".next"]
