@@ -3,6 +3,9 @@ import styles from '@/styles/Home/home.module.css';
 import infoStyles from '@/styles/Home/aboutus.module.css'
 import clsx from 'clsx';
 import {Cta, Values, Timeline, Philosophy} from '@/components/sections'; // Importar las secciones necesarias
+import { metadatos } from '@/lib/metadatos';
+
+export const metadata = metadatos({ ruta: '/' });
 
 const Home = () => {
     return (

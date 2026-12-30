@@ -6,16 +6,12 @@
       "@/*": ["./(pages)*"],
       "@/components/*": ["./src/components/*"],
       "@/data/*": ["./src/data/*"],
-      "@/hooks/*": ["./src/hooks/*"],
       "@/lib/*": ["./src/lib/*"],
-      "@/services/*": ["./src/services/*"],
       "@/styles/*": ["./styles/*"],
       "p/*": ["./public/*"],
       "~/*": ["../../*"],
       "~/apps/*": ["../../apps/*"],
-      "~/backend/*": ["../../apps/backend/*"],
-      "~/docs/*": ["../../Docs/*"],
-      "~/infra/*": ["../../infra/*"]
+      "~/backend/*": ["../../apps/backend/*"]
     }
   },
   "exclude": ["node_modules", ".next"]

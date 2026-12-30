@@ -33,14 +33,9 @@ eclipse-condos-web/
 │       │   └── Infrastructure/ # Capa de infraestructura
 │       └── composer.json       # Dependencias PHP
 │
-├── 📚 libs/                    # Librerías compartidas
-│   ├── data/                   # Tipos y clientes HTTP compartidos
-│   └── ui/                     # Componentes React reutilizables
-│
-├── 🚀 infra/                   # Infraestructura y despliegue
-│   └── nginx/                  # Configuración del servidor
-│
-└── 📖 Docs/                    # Documentación del proyecto
+└── 📚 libs/                    # Librerías compartidas
+    ├── data/                   # Tipos y clientes HTTP compartidos
+    └── ui/                     # Componentes React reutilizables
 ```
 
 ### 🚀 Comandos de Desarrollo
@@ -124,10 +119,9 @@ npm run dev
 - **Tailwind**: `apps/frontend/tailwind.config.js`
 - **PostCSS**: `apps/frontend/postcss.config.js`
 - **Laravel**: `apps/backend/composer.json`
-- **Nginx**: `infra/nginx/default.conf`
 
 #### Variables de Entorno
-- Frontend: Crear `.env.local` en `apps/frontend/`
+- Frontend: Crear `.env.local` en `apps/frontend/`. Opcional: `SITE_URL`, el dominio (sin barra final) que usan el sitemap y las imágenes al compartir; sin ella es `https://eclipsecondosmexico.com`
 - Backend: Crear `.env` en `apps/backend/`
 
 ### 🤝 Contribución
@@ -169,14 +163,9 @@ eclipse-condos-web/
 │       │   └── Infrastructure/ # Infrastructure layer
 │       └── composer.json       # PHP dependencies
 │
-├── 📚 libs/                    # Shared libraries
-│   ├── data/                   # Types and shared HTTP clients
-│   └── ui/                     # Reusable React components
-│
-├── 🚀 infra/                   # Infrastructure and deployment
-│   └── nginx/                  # Server configuration
-│
-└── 📖 Docs/                    # Project documentation
+└── 📚 libs/                    # Shared libraries
+    ├── data/                   # Types and shared HTTP clients
+    └── ui/                     # Reusable React components
 ```
 
 ### 🚀 Development Commands
@@ -260,10 +249,9 @@ npm run dev
 - **Tailwind**: `apps/frontend/tailwind.config.js`
 - **PostCSS**: `apps/frontend/postcss.config.js`
 - **Laravel**: `apps/backend/composer.json`
-- **Nginx**: `infra/nginx/default.conf`
 
 #### Environment Variables
-- Frontend: Create `.env.local` in `apps/frontend/`
+- Frontend: Create `.env.local` in `apps/frontend/`. Optional: `SITE_URL`, the domain (no trailing slash) used by the sitemap and share images; defaults to `https://eclipsecondosmexico.com`
 - Backend: Create `.env` in `apps/backend/`
 
 ### 🤝 Contributing

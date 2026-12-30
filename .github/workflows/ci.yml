@@ -28,4 +28,7 @@ jobs:
 
       - run: npm ci
 
+      # Falla si una dependencia de producción tiene una vulnerabilidad alta o crítica (#71)
+      - run: npm audit --omit=dev --audit-level=high
+
       - run: npm run build

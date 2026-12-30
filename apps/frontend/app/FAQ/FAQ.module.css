@@ -411,89 +411,6 @@
 }
 
 /* ================================= */
-/* CONTACT FORM */
-/* ================================= */
-
-.contactForm {
-  max-width: 600px;
-  margin: 0 auto;
-  text-align: left;
-}
-
-.formTitle {
-  font-size: 1.5rem;
-  font-weight: 600;
-  color: white;
-  margin-bottom: 1.5rem;
-  text-align: center;
-}
-
-.formRow {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  margin-bottom: 1rem;
-}
-
-.formInput,
-.formSelect,
-.formTextarea {
-  width: 100%;
-  padding: 1rem;
-  border: 2px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.05);
-  color: white;
-  border-radius: 8px;
-  font-size: 1rem;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
-  transition: all 0.3s ease;
-  box-sizing: border-box;
-}
-
-.formInput:focus,
-.formSelect:focus,
-.formTextarea:focus {
-  outline: none;
-  border-color: #60a5fa;
-  background: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
-}
-
-.formInput::placeholder,
-.formTextarea::placeholder {
-  color: rgba(255, 255, 255, 0.6);
-}
-
-.formSelect {
-  margin-bottom: 1rem;
-}
-
-.formTextarea {
-  margin-bottom: 1.5rem;
-  resize: vertical;
-  min-height: 120px;
-}
-
-.submitButton {
-  width: 100%;
-  padding: 1rem 2rem;
-  background: linear-gradient(135deg, #60a5fa, #a78bfa);
-  color: white;
-  border: none;
-  border-radius: 12px;
-  font-size: 1.1rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.submitButton:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(96, 165, 250, 0.4);
-}
-
-/* ================================= */
 /* RESPONSIVE DESIGN */
 /* ================================= */
 
@@ -556,11 +473,6 @@
     width: 100%;
     max-width: 250px;
     justify-content: center;
-  }
-  
-  .formRow {
-    grid-template-columns: 1fr;
-    gap: 1rem;
   }
   
   .questionButton {

@@ -3,75 +3,28 @@ export const navLinks = [
   {
     name: "INICIO",
     href: "/",
-    hasDropdown: false,
-    pageTitle: "Eclipse Condos - Condominios de Lujo en Playa del Carmen"
+    hasDropdown: false
   },
   {
     name: "AMENIDADES",
     href: "/amenidades",
-    hasDropdown: false,
-    pageTitle: "Amenidades"
+    hasDropdown: false
   },
   {
     name: "FAQ", 
     href: "/FAQ",
-    hasDropdown: false,
-    pageTitle: "Preguntas Frecuentes"
+    hasDropdown: false
   },
   {
     name: "DEPARTAMENTOS",
     href: "/departamentos",
     hasDropdown: true,
-    pageTitle: "Departamentos",
     dropdownItems: [
-      { name: "Departamento Luna", href: "/departamentos/eclipse-luna", pageTitle: "Departamentos" },
-      { name: "Departamento Mar", href: "/departamentos/eclipse-mar", pageTitle: "Departamentos" },
-      { name: "Departamento Sol", href: "/departamentos/eclipse-sol", pageTitle: "Departamentos" },
-      { name: "Departamento Tierra", href: "/departamentos/eclipse-tierra", pageTitle: "Departamentos" },
-      { name: "Departamento Arena", href: "/departamentos/eclipse-arena", pageTitle: "Departamentos" }
+      { name: "Departamento Luna", href: "/departamentos/eclipse-luna" },
+      { name: "Departamento Mar", href: "/departamentos/eclipse-mar" },
+      { name: "Departamento Sol", href: "/departamentos/eclipse-sol" },
+      { name: "Departamento Tierra", href: "/departamentos/eclipse-tierra" },
+      { name: "Departamento Arena", href: "/departamentos/eclipse-arena" }
     ]
   }
 ];
-
-// Mapeo completo de rutas a títulos - incluye rutas que no están en el navbar
-export const pageTitles = {
-  "/": "Eclipse Condos - Condominios de Lujo en Playa del Carmen",
-  "/actividades": "Actividades",
-  "/FAQ": "Preguntas Frecuentes",
-  "/departamentos": "Departamentos",
-  "/departamentos/eclipse-luna": "Departamentos",
-  "/departamentos/eclipse-mar": "Departamentos",
-  "/departamentos/eclipse-sol": "Departamentos", 
-  "/departamentos/eclipse-tierra": "Departamentos",
-  "/departamentos/eclipse-arena": "Departamentos",
-  "/about-us": "Nosotros"
-};
-
-// Función para obtener el título de una página basado en su ruta
-export const getPageTitle = (pathname) => {
-  // Buscar coincidencia exacta primero
-  if (pageTitles[pathname]) {
-    return pageTitles[pathname];
-  }
-  
-  // Si no encuentra coincidencia exacta, buscar patrones
-  if (pathname.startsWith('/departamentos/')) {
-    return "Departamentos";
-  }
-  
-  // Título por defecto
-  return "Eclipse Condos";
-};
-
-// Función para obtener el título completo con template
-export const getFullPageTitle = (pathname) => {
-  const baseTitle = getPageTitle(pathname);
-  
-  // Si es la página principal, devolver el título completo
-  if (pathname === "/") {
-    return baseTitle;
-  }
-  
-  // Para todas las demás páginas, aplicar el template
-  return `${baseTitle} | Eclipse Condos`;
-};
